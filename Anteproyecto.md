@@ -16,7 +16,7 @@
 **Diagrama de Bloque**
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Anteproyecto/Diagrama_de_bloque.jpg)
 
-**Componentes**
+**Materiales**
 
 * Microcontrolador MC9S08QE128.
 * Entorno de desarrollo CodeWarrior.
@@ -39,4 +39,8 @@
 * LM 324N.
 * 7404 NA.
 
+**Avance Firmware**
 
+ Para la familiarización con el DEMO-QE se creo un programa de prueba en el entorno de codewarrior cuyo funcionalidad es encender y apagar dos leds con cierto intervalos de tiempo. 
+
+ El código se encuentra en el siguiente link:
