@@ -14,3 +14,10 @@
 **Diagrama de Bloque**
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Anteproyecto/Diagrama_de_bloque.jpg)
 
+**Componentes**
+* 1 Diodo 1N5819.
+* 1 Capacitor CD288 (50V).
+* 1 LM2940.
+* 1 CGW 104.
+* 1 Led Verde.
+* 1 Resistencia 330 ohms  
