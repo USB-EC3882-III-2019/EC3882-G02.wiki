@@ -43,4 +43,4 @@
 
  Para la familiarización con el DEMO-QE se creo un programa de prueba en el entorno de codewarrior cuyo funcionalidad es encender y apagar dos leds con cierto intervalos de tiempo. 
 
- El código se encuentra en el siguiente link: [https://github.com/USB-EC3882-III-2019/EC3882-G02/tree/master/firmware/anteproyecto]
+ El código se encuentra en el siguiente [link](https://github.com/USB-EC3882-III-2019/EC3882-G02/tree/master/firmware/anteproyecto)
