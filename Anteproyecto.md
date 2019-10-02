@@ -15,9 +15,25 @@
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Anteproyecto/Diagrama_de_bloque.jpg)
 
 **Componentes**
+
+* Microcontrolador MC9S08QE128.
+* Entorno de desarrollo CodeWarrior.
+* Entorno de dearrollo de interfaz gráfica Processing.
+
+**Bolsa 1**
 * 1 Diodo 1N5819.
 * 1 Capacitor CD288 (50V).
 * 1 LM2940.
 * 1 CGW 104.
 * 1 Led Verde.
-* 1 Resistencia 330 ohms  
+* 1 Resistencia 330 ohms.
+
+**Bolsa 2**
+* 4 resistencias 1500 ohms.
+* 4 resistencias 100 ohms.
+* 4 resistencias 2200 ohms.
+* 2 Capacitores.
+* 4 zener.
+* LM 324N.
+* 7404 NA.
+
