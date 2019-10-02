@@ -4,6 +4,10 @@
 * Desarrollo, diseño y montaje de un osciloscopio digital empleando un sistema de adquisición de señal analógica, dicha señal pasará a un microcontrolador y por ultimo, la señal será vista en una interfaz gráfica.   
 
 **Objetivos**
-* Montaje de un sistema de Adquisición de señal analógico con su repectivo circuito de protección  empleando el microcontrolador MC9S08QE128.
 
-* Desarrollo de una aplicación para visualizar las señales p´rovenientes del micro 
+* Montaje de un sistema de Adquisición de señal analógico con su repectivo circuito de protección   empleando el microcontrolador MC9S08QE128.
+
+* Implementación de un protocolo de comunicación para implementars 
+  
+* Desarrollo de una interfaz Gráfica para visualizar la señal proveniente del microcontrolador.
+
