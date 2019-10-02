@@ -5,7 +5,9 @@
 
 **Objetivos**
 
-* Montaje de un sistema de Adquisición de señal analógico con su repectivo circuito de protección   empleando el microcontrolador MC9S08QE128.
+* Montaje de un sistema de Adquisición de señal analógico con su repectivo circuito de protección.
+
+* Implementación del microcontrolador MC9S08QE128 y Code Warrior para la adquisición de la señal digital. .
 
 * Implementación de un protocolo de comunicación para implementarse entre el microcontrolador y la PC. 
   
@@ -36,4 +38,5 @@
 * 4 zener.
 * LM 324N.
 * 7404 NA.
+
 
