@@ -7,7 +7,10 @@
 
 * Montaje de un sistema de Adquisición de señal analógico con su repectivo circuito de protección   empleando el microcontrolador MC9S08QE128.
 
-* Implementación de un protocolo de comunicación para implementars 
+* Implementación de un protocolo de comunicación para implementarse entre el microcontrolador y la PC. 
   
 * Desarrollo de una interfaz Gráfica para visualizar la señal proveniente del microcontrolador.
+
+**Diagrama de Bloque**
+
 
