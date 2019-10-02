@@ -12,5 +12,5 @@
 * Desarrollo de una interfaz Gráfica para visualizar la señal proveniente del microcontrolador.
 
 **Diagrama de Bloque**
-https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Anteproyecto/Diagrama_de_bloque.jpg
+![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Anteproyecto/Diagrama_de_bloque.jpg)
 
