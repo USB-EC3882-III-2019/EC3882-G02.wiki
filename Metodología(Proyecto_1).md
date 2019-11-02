@@ -68,7 +68,38 @@
 * Entorno de desarrollo CodeWarrior.
 
    Las señales obtenidas del circuito anterior tanto analógicas como digitales serán procesadas en esta etapa. Primero, las señales físicas antes mencionadas serán convertidas a digital con el conversor ADC que representara la amplitud del voltaje, esta señal convertida sera a complemento 2.
-   COmo
+   
+   Luego de convertir la señal con el ADC se procede a enviar dichos datos por el puerto serial RS-232 hasta la PC. Para ello, se emplea un protocolo de comunicación  ya que el microcontrolador envía paquetes de datos hasta un tamaño de 8 bits es decir 1 byte pero los datos obtenidos por cada canal son de 12 bits.
+   
+   Para el proyecto se utilizó un entramado de 5 bytes para contener la data provenientes de los 4 canales empleados (2 analógicos y 2 digitales). A continuación, se explicara mediante un ejemplo:
+
+   La representacion del entramado empleado sera de la siguiente manera: 
+   
+   m[0] = 1111 1111.
+
+   m[1] = 000D1 xxxx.
+
+   m[2] = xxxx xxxx.
+
+   m[3] = 000D2 xxxx.
+
+   m[4] = xxxx xxxx.
+
+   Los m[] indican los 5 bytes donde se guardaron los datos para el envió por puerto serial.
+
+   El primer byte m[0], son 0xFF e indicara el inicio del entramado.
+
+   El segundo byte m[2], los 4 bits mas significativos del canal analógico 1 (xxxx) es decir, los bits de la posición [11,8]. El bit ubicado en la posición [12] se utilizará como identificador del canal digital 1. los bits restantes serán 0.
+
+   El tercer byte m[3], contiene los 8 bits restantes del canal analógico 1 (xxxx xxxx) es decir, los bits de la posición [7,0].
+    
+   Para los bytes m[4] y m[5] se aplica lo mismo que los bytes m[2] y m[3] pero serán con los valores del canal analógico 2 y canal digital 2.
+   
+
+    
+     
+
+   
 
 
 
