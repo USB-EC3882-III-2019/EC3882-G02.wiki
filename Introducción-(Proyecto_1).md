@@ -8,4 +8,4 @@
   
 * Desarrollo de una interfaz Gráfica para visualizar la señal proveniente del microcontrolador.
 
-**Resumen##klkl# **
+**Resumen### **
