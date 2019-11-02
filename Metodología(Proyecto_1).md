@@ -60,7 +60,7 @@
 
 **3.  Microcontrolador**
 
-     Los materiales empleados fueron:
+   Los materiales empleados fueron:
 
 **Materiales**
 
@@ -94,6 +94,28 @@
    El tercer byte m[3], contiene los 8 bits restantes del canal analógico 1 (xxxx xxxx) es decir, los bits de la posición [7,0].
     
    Para los bytes m[4] y m[5] se aplica lo mismo que los bytes m[2] y m[3] pero serán con los valores del canal analógico 2 y canal digital 2.
+  
+   En el código se explica con mayor detalle el procedimiento del entramado. Para observar y verificar el correcto funcionamiento del envió de datos por puerto serial, se utiliza el programa realterm. 
+
+   El ancho de banda para la frecuencia de muestreo para el envio de datos sera de 2Khz o 2000 muestras por segundo de manera. Esto tiene como finalidad que las frecuencia menores a 2 khz se puedan observar correctamente en la interfaz gráfica es decir, con una señal a 100 hz se observara 20 muestras en la interfaz.
+
+   Por ultimo, para verificar que se cumple la tasa de muestreo, se configura un pin del micro de modo que se active cada vez que llegue a los 2000 muestreos por segundo.
+
+   A continuación se muestra el esquemático de los pines empleados del DEMOQE128: ----------- completar --
+
+
+***
+
+**4. Interfaz Gráfica** 
+
+**Materiales**
+
+* Processing.
+
+   klkl
+
+
+   
    
 
     
