@@ -1,3 +1,5 @@
+
+***
 **Objetivo**
 
 *Montaje de un sistema de Adquisición de señal analógico con su respectivo circuito de protección.
@@ -8,4 +10,7 @@
   
 * Desarrollo de una interfaz Gráfica para visualizar la señal proveniente del microcontrolador.
 
-**Resumen### **
+**Resumen **
+***
+
+
