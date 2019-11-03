@@ -44,17 +44,25 @@
 
    * **Regulador de voltaje a 5V**:
        
-      El LM2940 permite limitar la entrada de voltaje de una señal DC a 5V. A continuación se muestra el esquematico y la simulación del mismo: INSERTAR IMAGEN
+      El LM2940 permite limitar la entrada de voltaje de una señal DC a 5V. A continuación se muestra el esquemático y la simulación del mismo: 
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/lm2940.jpg)
+
    *  **Canal Analógico**:
 
       Con el LM324N se utilizará ´para las dos canales analógicos necesarios en el proyecto. Además en la salida del LM324N, se conectaron las resistencias de 330 ohmios y los zener para disminuir el voltaje de 5V a 3V que son necesarios para el funcionamiento del microcontrolador.
 
       A continuación, se muestra el esquemático del LM324N y la repectiva simulación en multisim:___COMPLETAR
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/LM324n.jpg)
+
    * **Canal Digital**:
 
       Para esta etapa del circuito se emplearon dos entradas de las compuertas del inversor lógico 7404 NA. En la salida del mismo, se emplearon resistencias de 1500, 2200, 100 ohmios y diodos zener para disminuir el voltaje de salida de 5V a 3V necesarios para el correcto funcionamiento del microcontrolador.
       
-       A continuación, se muestra el esquemático del LM324N y la repectiva simulación en multisim:___COMPLETAR
+       A continuación, se muestra el esquemático del 7404NA y la repectiva simulación en multisim:___COMPLETAR
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/7404na.jpg)
 
 ***
 
