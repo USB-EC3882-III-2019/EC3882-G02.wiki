@@ -97,7 +97,7 @@
 
    El primer byte m[0], son 0xFF e indicara el inicio del entramado.
 
-   El segundo byte m[2], los 4 bits mas significativos del canal analógico 1 (xxxx) es decir, los bits de la posición [11,8]. El bit ubicado en la posición [12] se utilizará como identificador del canal digital 1. los bits restantes serán 0.
+   El segundo byte m[2], contiene los 4 bits mas significativos del canal analógico 1 (xxxx) es decir, los bits de la posición [11,8] del canal antes mencionado. El bit ubicado en la posición [12] se utilizará como identificador del canal digital 1. los bits restantes serán 0.
 
    El tercer byte m[3], contiene los 8 bits restantes del canal analógico 1 (xxxx xxxx) es decir, los bits de la posición [7,0].
     
