@@ -111,7 +111,7 @@
 
    A continuación se muestra el esquemático de los pines empleados del DEMOQE128: ----------- completar --
 
-
+![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/Pines_DemoQE.jpg)
 ***
 
 **4. Interfaz Gráfica** 
