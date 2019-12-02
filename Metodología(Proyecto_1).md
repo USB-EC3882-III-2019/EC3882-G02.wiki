@@ -109,7 +109,7 @@
 
    Por ultimo, para verificar que se cumple la tasa de muestreo, se configura un pin del micro de modo que se active cada vez que llegue a los 2000 muestreos por segundo.
 
-   A continuación se muestra el esquemático de los pines empleados del DEMOQE128: ----------- completar --
+   A continuación se muestra el esquemático de los pines empleados del DEMOQE128:
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/Pines_DemoQE.jpg)
 ***
