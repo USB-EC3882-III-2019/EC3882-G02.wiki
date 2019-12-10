@@ -1,8 +1,15 @@
 **Resultados**
 
+![Proto y DemoQE](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Bateria/P2%20-%20Hardware%20-%20Proto%20y%20DemoQE.jpg)
+_Proto y DemoQE_
+Se muestra el circuito empleado para la entrada de señales provenientes del acelerómetro y de la foto resistencia.
+
 ![Fuente y osciloscopio](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Bateria/P2%20-%20Hardware%20-%20Fuente%20y%20osciloscopio.jpg)
 _Fuentes de poder y osciloscopio._
 El voltaje de la derecha muestra el nivel de referencia utilizado para el comparador. El de la izquierda, el utilizado para alimentar el circuito. En la pantalla se muestra el efecto de tapar la foto resistencia varias veces.
+
+![Interfaz gráfica](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Bateria/P2%20-%20Software%20-%20Interfaz%20gr%C3%A1fica.jpg)
+_Interfaz gráfica empleada para demostrar el funcionamiento del proyecto_
 
 ![Arduino y pantalla](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Bateria/P2%20-%20Hardware%20-%20Arduino%20y%20pantalla.jpg)
 _Pantalla, que muestra instrucciones de uso de la batería, programada en Arduino._
