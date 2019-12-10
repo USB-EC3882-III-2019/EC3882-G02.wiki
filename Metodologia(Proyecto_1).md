@@ -11,7 +11,7 @@
 
 **1. Señal de Entrada**
 
-   La señal de entrada para ser empleada en los canales analógicos serán de_____. Para los canales digitales se cambiara a CMOS y tendrán un valor de entrada de ____.
+   La señal de entrada para ser empleada en los canales analógicos serán de 5V. Para los canales digitales se cambiara a CMOS y tendrán un valor de entrada de 3 V.
 
 ***
 
@@ -119,4 +119,4 @@
 **Materiales**
 
 * Processing.
-   Las señales obtenidas, tanto analógicas como digitales serán mostradas en una interfaz gráfica realizada en Processing.      
+   Las señales obtenidas, tanto analógicas como digitales serán mostradas en una interfaz gráfica realizada en Processing. Primero, se definieron las variables empleadas para el desempaquetado, graficación y colocación de imágenes. Se empelaron detectores de pulsación para los tiempo y voltaje usados en el osciloscopio. Luego se definió una función capaz de realizar la lectura de los datos provenientes del DEMOQE        
