@@ -11,7 +11,7 @@
 
 **1. Señal de Entrada**
 
-   La señal de entrada para ser empleada en los canales analógicos serán de 5V. Para los canales digitales se cambiara a CMOS y tendrán un valor de entrada de 3 V.
+   La señal de entrada para ser empleada en los canales analógicos serán de 1V. Para los canales digitales se cambiara a CMOS y tendrán un valor de entrada de 4.5V.
 
 ***
 
