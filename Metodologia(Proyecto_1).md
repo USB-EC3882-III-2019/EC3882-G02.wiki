@@ -44,7 +44,7 @@
 
    * **Regulador de voltaje a 5V**:
        
-      El LM2940 permite limitar la entrada de voltaje de una señal DC a 5V. A continuación se muestra el esquemático y la simulación del mismo: 
+      El LM2940 permite limitar la entrada de voltaje de una señal DC a 5V. A continuación se muestra el esquemático: 
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/lm2940.jpg)
 
@@ -52,7 +52,7 @@
 
       Con el LM324N se utilizará ´para las dos canales analógicos necesarios en el proyecto. Además en la salida del LM324N, se conectaron las resistencias de 330 ohmios y los zener para disminuir el voltaje de 5V a 3V que son necesarios para el funcionamiento del microcontrolador.
 
-      A continuación, se muestra el esquemático del LM324N y la repectiva simulación en multisim:___COMPLETAR
+      A continuación, se muestra el esquemático del LM324N
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/osciloscopio/LM324n.jpg)
 
@@ -119,4 +119,4 @@
 **Materiales**
 
 * Processing.
-   Las señales obtenidas, tanto analógicas como digitales serán mostradas en una interfaz gráfica realizada en Processing. Primero, se definieron las variables empleadas para el desempaquetado, graficación y colocación de imágenes. Se empelaron detectores de pulsación para los tiempo y voltaje usados en el osciloscopio. Luego se definió una función capaz de realizar la lectura de los datos provenientes del DEMOQE        
+   Las señales obtenidas, tanto analógicas como digitales serán mostradas en una interfaz gráfica realizada en Processing. Primero, se definieron las variables empleadas para el desempaquetado, graficación y colocación de imágenes. Se empelaron detectores de pulsación para los tiempo y voltaje usados en el osciloscopio. Luego se definió una función capaz de realizar la lectura de los datos provenientes del DEMOQE. Luego de dicha lectura, se realiza el desempaquetado de los datos recibidos por el puerto serial para los 4 canales que serán utilizados en el Osciloscopio de la interfaz.       
