@@ -1,4 +1,10 @@
-  **Acelerómetro**
+**Filtro pasa bajo**
+***
+   Es un filtro electrónico que permite el paso de bajas frecuencias y atenúa el paso de frecuencias altas. La frecuencia de corte, donde la ganancia de la señal decae a -3 db/dec, viene dada por la ecuación 1/(2*pi*R*C), donde R y C son los valores respectivos de la resistencia y el condensador que conforman el circuito.
+
+![Filtro pasa bajo](https://github.com/USB-EC3882-III-2019/EC3882-G02/blob/master/docs/Bateria/Filtro%20pasa%20bajo.png)
+
+**Acelerómetro**
 ***
    Es un sensor que sirve para medir vibraciones y movimientos bien sesa en una, dos o en tres ejes. Existen distintos tipos de acelerómetros bien sea, capacitivos, mecánicos, piezo eléctricos, térmicos o piezo resistivo. 
 
